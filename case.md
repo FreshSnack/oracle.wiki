@@ -41,7 +41,8 @@ declare
   v_color_idx integer;
 begin
   v_color_idx := 3;
-  v_color     := case when v_color_idx = 1 then 'red' 
+  v_color     := case 
+                      when v_color_idx = 1 then 'red' 
                       when v_color_idx = 2 then 'white' 
                       when v_color_idx = 3 then 'blue' 
                       else 'black' 
