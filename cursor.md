@@ -10,6 +10,7 @@ begin
     exit when v_cursor%notfound;
     dbms_output.put_line(v_record.ename || '|' || v_record.job);
   end loop;
+  close v_cursor;
 end;
 ```
 * ref cursor
@@ -25,5 +26,6 @@ begin
     exit when v_cursor%notfound;
     dbms_output.put_line(v_record.ename || '|' || v_record.job);
   end loop;
+  close v_cursor;
 end;
 ```
