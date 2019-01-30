@@ -1,3 +1,4 @@
+```sql
 declare
 type type_map is table of varchar2(20) index by binary_integer;
 type type_tab is table of varchar2(30);
@@ -10,3 +11,4 @@ begin
  dbms_output.put_line(v_tab.count);
  dbms_output.put_line(v_arr.count);
 end;
+```
