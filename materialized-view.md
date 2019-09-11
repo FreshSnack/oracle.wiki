@@ -13,10 +13,18 @@ fast刷新的限制：
 create materialized view MV_USER_COM
 refresh fast on commit
 as
-select u.id,u.user_name,u.login_name,u.login_pwd, o.organ_code, o.organ_name, u.rowid user_rowid, o.rowid organ_rowid
-from sys_user u , sys_organ o where u.default_organ_id = o.id(+);
+select u.id,
+       u.user_name,
+       u.login_name,
+       u.login_pwd,
+       o.organ_code,
+       o.organ_name,
+       u.rowid      user_rowid,
+       o.rowid      organ_rowid
+  from sys_user u, sys_organ o
+ where u.default_organ_id = o.id(+);
 ```
-```
+```SQL
 drop materialized view MV_USER_COM
 drop materialized view log on sys_organ
 drop materialized view log on sys_user
