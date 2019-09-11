@@ -31,3 +31,5 @@ drop materialized view log on sys_user
 create materialized view log on sys_user with rowid
 create materialized view log on sys_organ with rowid
 ```
+
+http://www.blogjava.net/allan-oy/articles/57769.html
